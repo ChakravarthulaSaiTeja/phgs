@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F7F9FA] text-[#0A0A0A];
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-lg border border-white/30 rounded-2xl shadow-xl;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-primary to-accent;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+
+  .animate-gradient-1 {
+    background: linear-gradient(
+      135deg,
+      rgba(139, 69, 19, 0.1) 0%,
+      rgba(139, 69, 19, 0.3) 50%,
+      rgba(139, 69, 19, 0.1) 100%
+    );
+    background-size: 200% 200%;
+  }
+
+  .animate-gradient-2 {
+    background: linear-gradient(
+      135deg,
+      rgba(10, 75, 120, 0.05) 0%,
+      rgba(6, 185, 129, 0.1) 50%,
+      rgba(10, 75, 120, 0.05) 100%
+    );
+    background-size: 200% 200%;
+  }
+
+  .animate-gradient-3 {
+    background: linear-gradient(
+      135deg,
+      rgba(233, 30, 99, 0.05) 0%,
+      rgba(10, 75, 120, 0.1) 50%,
+      rgba(233, 30, 99, 0.05) 100%
+    );
+    background-size: 200% 200%;
+  }
+
+  .animate-gradient-4 {
+    background: linear-gradient(
+      135deg,
+      rgba(6, 185, 129, 0.05) 0%,
+      rgba(10, 75, 120, 0.1) 50%,
+      rgba(6, 185, 129, 0.05) 100%
+    );
+    background-size: 200% 200%;
+  }
+
+  @keyframes gradient-shift {
+    0% {
+      background-position: 0% 0%;
+    }
+    50% {
+      background-position: 100% 100%;
+    }
+    100% {
+      background-position: 0% 0%;
+    }
+  }
+
+  .animate-gradient-shift {
+    animation: gradient-shift 10s ease-in-out infinite;
+  }
+}
+
